@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
-<title id="title">GitHub в цифрах — 8 проектов, 3 звёзд, 2 подписчиков</title>
+<title id="title">GitHub в цифрах — 9 проектов, 3 звёзд, 2 подписчиков</title>
 <desc id="desc">Публичные проекты LogicStackDev на GitHub, звёзды, подписчики и распределение языков программирования по байтам кода. Обновлено 21.12.2026.</desc>
 <defs>
   <linearGradient id="cardgrad" x1="0" y1="0" x2="1" y2="1">
@@ -56,7 +56,7 @@
   </g>
   <circle cx="59.00" cy="95" r="3" fill="#D89A3F"/>
   <text x="71.00" y="99" font-family="'JetBrains Mono','Cascadia Mono',Consolas,monospace" font-size="10.3" font-weight="600" letter-spacing="1.15" fill="#A7ADB6">ПРОЕКТОВ</text>
-  <text x="57.00" y="137" font-family="'JetBrains Mono','Cascadia Mono',Consolas,monospace" font-size="35" font-weight="700" letter-spacing="-1" fill="#ECEEF2">8</text>
+  <text x="57.00" y="137" font-family="'JetBrains Mono','Cascadia Mono',Consolas,monospace" font-size="35" font-weight="700" letter-spacing="-1" fill="#ECEEF2">9</text>
 
   <g filter="url(#raisedSm)">
     <rect x="323.50" y="66" width="267.50" height="87" rx="21" fill="url(#tilegrad)" stroke="#363C45" stroke-width="1.1"/>
@@ -80,8 +80,8 @@
   <text x="913.50" y="137" font-family="'JetBrains Mono','Cascadia Mono',Consolas,monospace" font-size="35" font-weight="700" letter-spacing="-1" fill="#ECEEF2">2022</text>
 
   <text x="40" y="191" font-family="'JetBrains Mono','Cascadia Mono',Consolas,monospace" font-size="10.4" font-weight="600" letter-spacing="1.55" fill="#A7ADB6">ЯЗЫКИ ПРОЕКТОВ</text>
-  <rect x="38.00" y="203" width="453.85" height="16" rx="5.5" fill="#E5AE5C"/><rect x="495.85" y="203" width="369.26" height="16" rx="5.5" fill="#D89A3F"/><rect x="869.11" y="203" width="162.08" height="16" rx="5.5" fill="#C47A52"/><rect x="1035.19" y="203" width="98.06" height="16" rx="5.5" fill="#BFA77A"/><rect x="1137.25" y="203" width="24.75" height="16" rx="5.5" fill="#6DB887"/>
-  <circle cx="44.00" cy="251" r="4.3" fill="#E5AE5C"/><text x="55.00" y="255.5" font-family="'Manrope','Golos Text','Segoe UI',Arial,sans-serif" font-size="13.3" font-weight="600" fill="#A7ADB6">Python 41%</text><circle cx="268.80" cy="251" r="4.3" fill="#D89A3F"/><text x="279.80" y="255.5" font-family="'Manrope','Golos Text','Segoe UI',Arial,sans-serif" font-size="13.3" font-weight="600" fill="#A7ADB6">C# 33%</text><circle cx="493.60" cy="251" r="4.3" fill="#C47A52"/><text x="504.60" y="255.5" font-family="'Manrope','Golos Text','Segoe UI',Arial,sans-serif" font-size="13.3" font-weight="600" fill="#A7ADB6">Web 15%</text><circle cx="718.40" cy="251" r="4.3" fill="#BFA77A"/><text x="729.40" y="255.5" font-family="'Manrope','Golos Text','Segoe UI',Arial,sans-serif" font-size="13.3" font-weight="600" fill="#A7ADB6">Scripts 9%</text><circle cx="943.20" cy="251" r="4.3" fill="#6DB887"/><text x="954.20" y="255.5" font-family="'Manrope','Golos Text','Segoe UI',Arial,sans-serif" font-size="13.3" font-weight="600" fill="#A7ADB6">Go 2%</text>
+  <rect x="38.00" y="203" width="220.41" height="16" rx="5.5" fill="#E5AE5C"/><rect x="262.41" y="203" width="750.95" height="16" rx="5.5" fill="#D89A3F"/><rect x="1017.36" y="203" width="77.40" height="16" rx="5.5" fill="#C47A52"/><rect x="1098.76" y="203" width="47.11" height="16" rx="5.5" fill="#BFA77A"/><rect x="1149.87" y="203" width="12.13" height="16" rx="5.5" fill="#6DB887"/>
+  <circle cx="44.00" cy="251" r="4.3" fill="#E5AE5C"/><text x="55.00" y="255.5" font-family="'Manrope','Golos Text','Segoe UI',Arial,sans-serif" font-size="13.3" font-weight="600" fill="#A7ADB6">Python 20%</text><circle cx="268.80" cy="251" r="4.3" fill="#D89A3F"/><text x="279.80" y="255.5" font-family="'Manrope','Golos Text','Segoe UI',Arial,sans-serif" font-size="13.3" font-weight="600" fill="#A7ADB6">C# 67%</text><circle cx="493.60" cy="251" r="4.3" fill="#C47A52"/><text x="504.60" y="255.5" font-family="'Manrope','Golos Text','Segoe UI',Arial,sans-serif" font-size="13.3" font-weight="600" fill="#A7ADB6">Web 7%</text><circle cx="718.40" cy="251" r="4.3" fill="#BFA77A"/><text x="729.40" y="255.5" font-family="'Manrope','Golos Text','Segoe UI',Arial,sans-serif" font-size="13.3" font-weight="600" fill="#A7ADB6">Scripts 5%</text><circle cx="943.20" cy="251" r="4.3" fill="#6DB887"/><text x="954.20" y="255.5" font-family="'Manrope','Golos Text','Segoe UI',Arial,sans-serif" font-size="13.3" font-weight="600" fill="#A7ADB6">Go 1%</text>
   <text x="39" y="291" font-family="'Manrope','Golos Text','Segoe UI',Arial,sans-serif" font-size="10.8" fill="#838A93">по байтам кода в публичных проектах · обновляется через GitHub Actions</text>
   <rect x="0.7" y="0.7" width="1198.6" height="308.6" rx="31.3" fill="none" stroke="#343942" stroke-width="1.2"/>
 </svg>

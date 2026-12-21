@@ -864,12 +864,11 @@ def github_get(url: str, token: str | None) -> object:
 def fetch_stats(user: str, token: str | None) -> dict:
     profile = github_get(f"https://api.github.com/users/{user}", token)
     repos = github_get(f"https://api.github.com/users/{user}/repos?per_page=100&type=owner&sort=updated", token)
-    excluded = {user.lower(), "mikhail-sergeev-dev", "ai-assistant"}
+    excluded = {user.lower(), "mikhail-sergeev-dev"}
     projects = [
         r for r in repos
         if not r.get("fork") and not r.get("archived")
         and str(r.get("name", "")).lower() not in excluded
-        and int(r.get("size", 0)) > 0
     ]
     languages: dict[str, int] = {}
     for repo in projects:

@@ -118,7 +118,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
-    <img src="assets/stats-dark.svg" alt="GitHub-статистика LogicStackDev: 8 публичных проектов, 3 звезды, 2 подписчика, на GitHub с 2022 года." width="100%">
+    <img src="assets/stats-dark.svg" alt="GitHub-статистика LogicStackDev: публичные проекты, звёзды, подписчики, год регистрации и языки программирования." width="100%">
   </picture>
 </p>
 

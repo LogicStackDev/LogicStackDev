@@ -1,17 +1,17 @@
 {
-  "repos": 8,
+  "repos": 9,
   "stars": 3,
   "followers": 2,
   "since": 2022,
   "date": "2026-12-21",
   "languages": {
+    "C#": 506461,
     "Python": 150544,
-    "C#": 122730,
     "HTML": 24251,
     "Batchfile": 22953,
     "CSS": 20316,
+    "PowerShell": 10182,
     "JavaScript": 10040,
-    "PowerShell": 9452,
     "Go": 8137,
     "Dockerfile": 1154
   }

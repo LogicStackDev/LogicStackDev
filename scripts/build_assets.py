@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the LogicStacks GitHub profile artwork.
+"""Build the LogicStackDev GitHub profile artwork.
 
 The design follows https://logicstacks.ru/: warm graphite, copper/amber accents,
 soft-UI surfaces and a bento layout. No third-party Python packages are needed.
@@ -25,7 +25,7 @@ ASSETS = ROOT / "assets"
 ICON_DIR = ROOT / "scripts" / "icons"
 SCREEN_DIR = ROOT / "scripts" / "screens"
 STATS_FILE = ROOT / "scripts" / "stats.json"
-DEFAULT_USER = "LogicStacks"
+DEFAULT_USER = "LogicStackDev"
 
 SANS = "'Manrope','Golos Text','Segoe UI',Arial,sans-serif"
 MONO = "'JetBrains Mono','Cascadia Mono',Consolas,monospace"
@@ -123,7 +123,7 @@ PROJECTS = [
         "label": "PYTHON · FASTAPI · REST · PYTEST",
         "title": "Camera-Monitoring-API",
         "desc": "Мониторинг камер Macroscop: асинхронный опрос, health-метрики и стресс-тест.",
-        "url": "https://github.com/LogicStacks/Camera-Monitoring-API",
+        "url": "https://github.com/LogicStackDev/Camera-Monitoring-API",
         "icon": "camera",
         "accent": 0,
     },
@@ -132,7 +132,7 @@ PROJECTS = [
         "label": "PYTHON · WINDOWS · POWERSHELL",
         "title": "RebootAppScript",
         "desc": "Супервизор приложений: перезапуск по расписанию, автозапуск и логи с ротацией.",
-        "url": "https://github.com/LogicStacks/RebootAppScript",
+        "url": "https://github.com/LogicStackDev/RebootAppScript",
         "icon": "reboot",
         "accent": 1,
     },
@@ -141,7 +141,7 @@ PROJECTS = [
         "label": "C# · WINFORMS · EF CORE · SQL SERVER",
         "title": "Beton",
         "desc": "Настольная система учёта заказов и склада для Windows.",
-        "url": "https://github.com/LogicStacks/Beton",
+        "url": "https://github.com/LogicStackDev/Beton",
         "icon": "desktop",
         "accent": 2,
     },
@@ -150,7 +150,7 @@ PROJECTS = [
         "label": "PYTHON · DJANGO · DOCKER",
         "title": "Diplom",
         "desc": "Учебный интернет-магазин: каталог, корзина, купоны, заказы и уведомления.",
-        "url": "https://github.com/LogicStacks/Diplom",
+        "url": "https://github.com/LogicStackDev/Diplom",
         "icon": "cart",
         "accent": 3,
     },
@@ -343,14 +343,14 @@ def hero_svg(t: dict, theme: str) -> str:
 '''
     chips = ""
     cx = 62.0
-    for i, (label, accent) in enumerate([("logicstacks.ru ↗", True), ("t.me/LogicStacks", False), ("Москва", False)]):
+    for i, (label, accent) in enumerate([("logicstacks.ru ↗", True), ("@LogicStackDev", False), ("Москва", False)]):
         markup, width = pill(cx, 397, label, t, accent=accent, height=36)
         chips += markup
         cx += width + 9
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
-<title id="title">LogicStacks — Михаил Сергеев, Python-разработчик</title>
-<desc id="desc">Пишу код, который приносит результат. Backend, сайты, Telegram-боты и интеграции. LogicStack`s, logicstacks.ru.</desc>
+<title id="title">LogicStackDev — Михаил Сергеев, Python-разработчик</title>
+<desc id="desc">Пишу код, который приносит результат. Backend, сайты, Telegram-боты и интеграции. LogicStack's, logicstacks.ru.</desc>
 <style>
   .blink {{ animation: blink 1.15s steps(1,end) infinite; }}
   @keyframes blink {{ 0%,48% {{ opacity: 1; }} 50%,100% {{ opacity: 0; }} }}
@@ -375,8 +375,8 @@ def hero_svg(t: dict, theme: str) -> str:
   <path d="M38 52 V32 H58" fill="none" stroke="{t["accent"]}" stroke-width="2" opacity="0.42" stroke-linecap="round"/>
 
   {mark}
-  <text x="143" y="91" font-family="{SANS}" font-size="32" font-weight="800" letter-spacing="-0.6"><tspan fill="{t["ink"]}">Logic</tspan><tspan fill="{t["accent"]}">Stack`s</tspan></text>
-  <text x="144" y="114" font-family="{MONO}" font-size="10.4" font-weight="600" letter-spacing="1.5" fill="{t["subtle"]}">PYTHON · BACKEND · AUTOMATION</text>
+  <text x="143" y="91" font-family="{SANS}" font-size="31" font-weight="800" letter-spacing="-0.6"><tspan fill="{t["ink"]}">Logic</tspan><tspan fill="{t["accent"]}">StackDev</tspan></text>
+  <text x="144" y="114" font-family="{MONO}" font-size="10.4" font-weight="600" letter-spacing="1.5" fill="{t["subtle"]}">LOGICSTACK'S · PYTHON · BACKEND</text>
 
   <rect x="62" y="137" width="224" height="32" rx="16" fill="{t["ok"]}" fill-opacity="0.10" stroke="{t["ok"]}" stroke-opacity="0.38"/>
   <circle cx="81" cy="153" r="4" fill="{t["ok"]}"><animate attributeName="opacity" values="1;0.35;1" dur="2.8s" repeatCount="indefinite"/></circle>
@@ -395,12 +395,12 @@ def hero_svg(t: dict, theme: str) -> str:
     <circle cx="718" cy="90" r="4.5" fill="#D56B5A" opacity="0.9"/>
     <circle cx="735" cy="90" r="4.5" fill="#D89A3F" opacity="0.92"/>
     <circle cx="752" cy="90" r="4.5" fill="#62AA7A" opacity="0.92"/>
-    <text x="916" y="94" text-anchor="middle" font-family="{MONO}" font-size="11" fill="{t["term_dim"]}">logicstacks — server log</text>
+    <text x="916" y="94" text-anchor="middle" font-family="{MONO}" font-size="11" fill="{t["term_dim"]}">logicstackdev — server log</text>
     <circle cx="1118" cy="90" r="3.4" fill="{t["term_ok"]}"/>
     <line x1="690" y1="112" x2="1142" y2="112" stroke="{t["term_border"]}" stroke-width="1"/>
 
-    <text x="716" y="148" font-family="{MONO}" font-size="13.2"><tspan fill="{t["term_prompt"]}">$</tspan><tspan dx="8" fill="{t["term_text"]}">logicstacks --whoami</tspan></text>
-    <text x="730" y="175" font-family="{MONO}" font-size="13.2" font-weight="600" fill="{t["term_ok"]}">mikhail@logicstacks</text>
+    <text x="716" y="148" font-family="{MONO}" font-size="13.2"><tspan fill="{t["term_prompt"]}">$</tspan><tspan dx="8" fill="{t["term_text"]}">logicstackdev --whoami</tspan></text>
+    <text x="730" y="175" font-family="{MONO}" font-size="13.2" font-weight="600" fill="{t["term_ok"]}">mikhail@logicstackdev</text>
     <text x="730" y="201" font-family="{MONO}" font-size="13.2" fill="{t["term_muted"]}">role    python · backend · automation</text>
     <text x="730" y="226" font-family="{MONO}" font-size="13.2" fill="{t["term_muted"]}">stack   fastapi · django · postgresql</text>
     <text x="716" y="272" font-family="{MONO}" font-size="13.2"><tspan fill="{t["term_prompt"]}">$</tspan><tspan dx="8" fill="{t["term_text"]}">./build --from-idea-to-launch</tspan></text>
@@ -566,7 +566,7 @@ def stack_svg(t: dict, theme: str) -> str:
   <text x="{x + 65:.2f}" y="{y + 54.5}" font-family="{SANS}" font-size="13.3" font-weight="700" letter-spacing="-0.15" fill="{t["ink"]}">{esc(label)}</text>
 '''
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
-<title id="title">Стек LogicStacks</title>
+<title id="title">Стек LogicStackDev</title>
 <desc id="desc">Python, FastAPI, Django, PostgreSQL, Redis, Celery, Docker, JavaScript, React, Telegram API, Git, Linux, Go, C# / .NET.</desc>
 {art_defs(t, theme)}
 <defs>
@@ -792,7 +792,7 @@ def stats_svg(t: dict, theme: str, stats: dict) -> str:
         display_date = str(stats.get("date", ""))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
 <title id="title">GitHub в цифрах — {esc(stats["repos"])} проектов, {esc(stats["stars"])} звёзд, {esc(stats["followers"])} подписчиков</title>
-<desc id="desc">Публичные проекты LogicStacks на GitHub, звёзды, подписчики и распределение языков программирования по байтам кода. Обновлено {esc(display_date)}.</desc>
+<desc id="desc">Публичные проекты LogicStackDev на GitHub, звёзды, подписчики и распределение языков программирования по байтам кода. Обновлено {esc(display_date)}.</desc>
 {art_defs(t, theme)}
 <defs>
   <clipPath id="frame"><rect width="1200" height="310" rx="32"/></clipPath>

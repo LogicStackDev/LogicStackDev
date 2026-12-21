@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176" role="img" aria-labelledby="title desc">
 <title id="title">Camera-Monitoring-API</title>
-<desc id="desc">Мониторинг камер Macroscop: асинхронный опрос, health-метрики и стресс-тест. PYTHON · FASTAPI · REST · PYTEST. https://github.com/LogicStacks/Camera-Monitoring-API</desc>
+<desc id="desc">Мониторинг камер Macroscop: асинхронный опрос, health-метрики и стресс-тест. PYTHON · FASTAPI · REST · PYTEST. https://github.com/LogicStackDev/Camera-Monitoring-API</desc>
 <defs>
   <linearGradient id="cardgrad" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#22252A"/>

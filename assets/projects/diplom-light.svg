@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176" role="img" aria-labelledby="title desc">
 <title id="title">Diplom</title>
-<desc id="desc">Учебный интернет-магазин: каталог, корзина, купоны, заказы и уведомления. PYTHON · DJANGO · DOCKER. https://github.com/LogicStacks/Diplom</desc>
+<desc id="desc">Учебный интернет-магазин: каталог, корзина, купоны, заказы и уведомления. PYTHON · DJANGO · DOCKER. https://github.com/LogicStackDev/Diplom</desc>
 <defs>
   <linearGradient id="cardgrad" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#EDF0F2"/>

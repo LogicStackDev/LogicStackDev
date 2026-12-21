@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+<title id="title">GitHub в цифрах — 8 проектов, 3 звёзд, 2 подписчиков</title>
+<desc id="desc">Публичные проекты LogicStacks на GitHub, звёзды, подписчики и распределение языков программирования по байтам кода. Обновлено 21.12.2026.</desc>
+<defs>
+  <linearGradient id="cardgrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#EDF0F2"/>
+    <stop offset="1" stop-color="#DEE1E4"/>
+  </linearGradient>
+  <linearGradient id="tilegrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#EEF0F2"/>
+    <stop offset="1" stop-color="#DDE0E3"/>
+  </linearGradient>
+  <linearGradient id="accentgrad" x1="0" y1="0" x2="1" y2="0.4">
+    <stop offset="0" stop-color="#C67A38"/>
+    <stop offset="1" stop-color="#A45C29"/>
+  </linearGradient>
+  <linearGradient id="termgrad" x1="0" y1="0" x2="0.7" y2="1">
+    <stop offset="0" stop-color="#202328"/>
+    <stop offset="1" stop-color="#15171A"/>
+  </linearGradient>
+  <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#C67A38" stop-opacity="0.13"/>
+    <stop offset="1" stop-color="#C67A38" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#565C63" stop-opacity="0.09"/>
+    <stop offset="1" stop-color="#565C63" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.25" fill="#2A2E33"/>
+  </pattern>
+  
+  <filter id="raised" x="-14%" y="-18%" width="128%" height="146%" color-interpolation-filters="sRGB">
+    <feDropShadow dx="9" dy="11" stdDeviation="10" flood-color="#77818E" flood-opacity="0.36"/>
+    <feDropShadow dx="-5" dy="-5" stdDeviation="7" flood-color="#FFFFFF" flood-opacity="0.88"/>
+  </filter>
+  <filter id="raisedSm" x="-20%" y="-24%" width="140%" height="158%" color-interpolation-filters="sRGB">
+    <feDropShadow dx="5" dy="7" stdDeviation="6" flood-color="#77818E" flood-opacity="0.33"/>
+    <feDropShadow dx="-3" dy="-3" stdDeviation="5" flood-color="#FFFFFF" flood-opacity="0.9"/>
+  </filter>
+</defs>
+<defs>
+  <clipPath id="frame"><rect width="1200" height="310" rx="32"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="310" fill="#E4E6E8"/>
+  <rect x="640" width="560" height="310" fill="url(#dots)" opacity="0.035"/>
+  <circle cx="1170" cy="0" r="310" fill="url(#glowA)"/>
+  <circle cx="40" cy="320" r="270" fill="url(#glowB)"/>
+</g>
+  <text x="38" y="48" font-family="'JetBrains Mono','Cascadia Mono',Consolas,monospace" font-size="12.2" font-weight="700" letter-spacing="2.35" fill="#A45C29">GITHUB // DASHBOARD</text>
+  <text x="1162" y="48" text-anchor="end" font-family="'Manrope','Golos Text','Segoe UI',Arial,sans-serif" font-size="11.3" fill="#6E747B">обновлено 21.12.2026</text>
+
+  <g filter="url(#raisedSm)">
+    <rect x="38.00" y="66" width="267.50" height="87" rx="21" fill="url(#tilegrad)" stroke="#F4F6F7" stroke-width="1.1"/>
+  </g>
+  <circle cx="59.00" cy="95" r="3" fill="#A45C29"/>
+  <text x="71.00" y="99" font-family="'JetBrains Mono','Cascadia Mono',Consolas,monospace" font-size="10.3" font-weight="600" letter-spacing="1.15" fill="#565C63">ПРОЕКТОВ</text>
+  <text x="57.00" y="137" font-family="'JetBrains Mono','Cascadia Mono',Consolas,monospace" font-size="35" font-weight="700" letter-spacing="-1" fill="#2A2E33">8</text>
+
+  <g filter="url(#raisedSm)">
+    <rect x="323.50" y="66" width="267.50" height="87" rx="21" fill="url(#tilegrad)" stroke="#F4F6F7" stroke-width="1.1"/>
+  </g>
+  <circle cx="344.50" cy="95" r="3" fill="#A45C29"/>
+  <text x="356.50" y="99" font-family="'JetBrains Mono','Cascadia Mono',Consolas,monospace" font-size="10.3" font-weight="600" letter-spacing="1.15" fill="#565C63">ЗВЁЗД</text>
+  <text x="342.50" y="137" font-family="'JetBrains Mono','Cascadia Mono',Consolas,monospace" font-size="35" font-weight="700" letter-spacing="-1" fill="#2A2E33">3</text>
+
+  <g filter="url(#raisedSm)">
+    <rect x="609.00" y="66" width="267.50" height="87" rx="21" fill="url(#tilegrad)" stroke="#F4F6F7" stroke-width="1.1"/>
+  </g>
+  <circle cx="630.00" cy="95" r="3" fill="#A45C29"/>
+  <text x="642.00" y="99" font-family="'JetBrains Mono','Cascadia Mono',Consolas,monospace" font-size="10.3" font-weight="600" letter-spacing="1.15" fill="#565C63">ПОДПИСЧИКОВ</text>
+  <text x="628.00" y="137" font-family="'JetBrains Mono','Cascadia Mono',Consolas,monospace" font-size="35" font-weight="700" letter-spacing="-1" fill="#2A2E33">2</text>
+
+  <g filter="url(#raisedSm)">
+    <rect x="894.50" y="66" width="267.50" height="87" rx="21" fill="url(#tilegrad)" stroke="#F4F6F7" stroke-width="1.1"/>
+  </g>
+  <circle cx="915.50" cy="95" r="3" fill="#A45C29"/>
+  <text x="927.50" y="99" font-family="'JetBrains Mono','Cascadia Mono',Consolas,monospace" font-size="10.3" font-weight="600" letter-spacing="1.15" fill="#565C63">GITHUB С</text>
+  <text x="913.50" y="137" font-family="'JetBrains Mono','Cascadia Mono',Consolas,monospace" font-size="35" font-weight="700" letter-spacing="-1" fill="#2A2E33">2022</text>
+
+  <text x="40" y="191" font-family="'JetBrains Mono','Cascadia Mono',Consolas,monospace" font-size="10.4" font-weight="600" letter-spacing="1.55" fill="#565C63">ЯЗЫКИ ПРОЕКТОВ</text>
+  <rect x="38.00" y="203" width="453.85" height="16" rx="5.5" fill="#A45C29"/><rect x="495.85" y="203" width="369.26" height="16" rx="5.5" fill="#BD7438"/><rect x="869.11" y="203" width="162.08" height="16" rx="5.5" fill="#B87655"/><rect x="1035.19" y="203" width="98.06" height="16" rx="5.5" fill="#987A48"/><rect x="1137.25" y="203" width="24.75" height="16" rx="5.5" fill="#3F7A54"/>
+  <circle cx="44.00" cy="251" r="4.3" fill="#A45C29"/><text x="55.00" y="255.5" font-family="'Manrope','Golos Text','Segoe UI',Arial,sans-serif" font-size="13.3" font-weight="600" fill="#565C63">Python 41%</text><circle cx="268.80" cy="251" r="4.3" fill="#BD7438"/><text x="279.80" y="255.5" font-family="'Manrope','Golos Text','Segoe UI',Arial,sans-serif" font-size="13.3" font-weight="600" fill="#565C63">C# 33%</text><circle cx="493.60" cy="251" r="4.3" fill="#B87655"/><text x="504.60" y="255.5" font-family="'Manrope','Golos Text','Segoe UI',Arial,sans-serif" font-size="13.3" font-weight="600" fill="#565C63">Web 15%</text><circle cx="718.40" cy="251" r="4.3" fill="#987A48"/><text x="729.40" y="255.5" font-family="'Manrope','Golos Text','Segoe UI',Arial,sans-serif" font-size="13.3" font-weight="600" fill="#565C63">Scripts 9%</text><circle cx="943.20" cy="251" r="4.3" fill="#3F7A54"/><text x="954.20" y="255.5" font-family="'Manrope','Golos Text','Segoe UI',Arial,sans-serif" font-size="13.3" font-weight="600" fill="#565C63">Go 2%</text>
+  <text x="39" y="291" font-family="'Manrope','Golos Text','Segoe UI',Arial,sans-serif" font-size="10.8" fill="#6E747B">по байтам кода в публичных проектах · обновляется через GitHub Actions</text>
+  <rect x="0.7" y="0.7" width="1198.6" height="308.6" rx="31.3" fill="none" stroke="rgba(42,46,51,0.13)" stroke-width="1.2"/>
+</svg>

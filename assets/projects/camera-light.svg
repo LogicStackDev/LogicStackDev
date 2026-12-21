@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176" role="img" aria-labelledby="title desc">
+<title id="title">Camera-Monitoring-API</title>
+<desc id="desc">Мониторинг камер Macroscop: асинхронный опрос, health-метрики и стресс-тест. PYTHON · FASTAPI · REST · PYTEST. https://github.com/LogicStacks/Camera-Monitoring-API</desc>
+<defs>
+  <linearGradient id="cardgrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#EDF0F2"/>
+    <stop offset="1" stop-color="#DEE1E4"/>
+  </linearGradient>
+  <linearGradient id="tilegrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#EEF0F2"/>
+    <stop offset="1" stop-color="#DDE0E3"/>
+  </linearGradient>
+  <linearGradient id="accentgrad" x1="0" y1="0" x2="1" y2="0.4">
+    <stop offset="0" stop-color="#C67A38"/>
+    <stop offset="1" stop-color="#A45C29"/>
+  </linearGradient>
+  <linearGradient id="termgrad" x1="0" y1="0" x2="0.7" y2="1">
+    <stop offset="0" stop-color="#202328"/>
+    <stop offset="1" stop-color="#15171A"/>
+  </linearGradient>
+  <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#C67A38" stop-opacity="0.13"/>
+    <stop offset="1" stop-color="#C67A38" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#565C63" stop-opacity="0.09"/>
+    <stop offset="1" stop-color="#565C63" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.25" fill="#2A2E33"/>
+  </pattern>
+  
+  <filter id="raised" x="-14%" y="-18%" width="128%" height="146%" color-interpolation-filters="sRGB">
+    <feDropShadow dx="9" dy="11" stdDeviation="10" flood-color="#77818E" flood-opacity="0.36"/>
+    <feDropShadow dx="-5" dy="-5" stdDeviation="7" flood-color="#FFFFFF" flood-opacity="0.88"/>
+  </filter>
+  <filter id="raisedSm" x="-20%" y="-24%" width="140%" height="158%" color-interpolation-filters="sRGB">
+    <feDropShadow dx="5" dy="7" stdDeviation="6" flood-color="#77818E" flood-opacity="0.33"/>
+    <feDropShadow dx="-3" dy="-3" stdDeviation="5" flood-color="#FFFFFF" flood-opacity="0.9"/>
+  </filter>
+</defs>
+<defs><clipPath id="frame"><rect width="1200" height="176" rx="32"/></clipPath></defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="176" fill="#E4E6E8"/>
+  <rect x="760" width="440" height="176" fill="url(#dots)" opacity="0.035"/>
+  <circle cx="1180" cy="10" r="250" fill="url(#glowA)"/>
+  <g filter="url(#raisedSm)">
+    <rect x="24" y="17" width="1152" height="132" rx="26" fill="url(#cardgrad)" stroke="#F3F5F6" stroke-width="1.15"/>
+  </g>
+  <rect x="46" y="40" width="86" height="86" rx="23" fill="url(#tilegrad)" stroke="#F4F6F7" stroke-width="1.1"/>
+  <g transform="translate(89 83)" fill="none" stroke="#A45C29" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="-21" y="-13" width="29" height="25" rx="6" fill="#A45C29" fill-opacity="0.12"/><path d="M8 -3 L22 -12 V12 L8 3 Z" fill="#A45C29" fill-opacity="0.34"/><circle cx="-7" cy="-0.5" r="6.3" fill="#A45C29" fill-opacity="0.17"/><path d="M-15 12 V18 H-2"/></g>
+  <circle cx="116" cy="57" r="2.2" fill="#A45C29" opacity="0.8"/>
+  <text x="154" y="52" font-family="'JetBrains Mono','Cascadia Mono',Consolas,monospace" font-size="10.7" font-weight="700" letter-spacing="1.35" fill="#A45C29">PYTHON · FASTAPI · REST · PYTEST</text>
+  <text x="153" y="86" font-family="'Manrope','Golos Text','Segoe UI',Arial,sans-serif" font-size="26" font-weight="800" letter-spacing="-0.5" fill="#2A2E33">Camera-Monitoring-API</text>
+  <text x="154" y="119" font-family="'Manrope','Golos Text','Segoe UI',Arial,sans-serif" font-size="15.4" fill="#565C63">Мониторинг камер Macroscop: асинхронный опрос, health-метрики и стресс-тест.</text>
+  <text x="1144" y="62" text-anchor="end" font-family="'JetBrains Mono','Cascadia Mono',Consolas,monospace" font-size="10.5" font-weight="600" letter-spacing="1.15" fill="#6E747B">01 / 04</text>
+  <text x="1144" y="102" text-anchor="end" font-family="'Manrope','Golos Text','Segoe UI',Arial,sans-serif" font-size="13.8" font-weight="700" fill="#A45C29">открыть  ↗</text>
+  <rect x="0" y="0" width="1200" height="176" rx="32" fill="none" stroke="rgba(42,46,51,0.13)" stroke-width="1.2"/>
+</g>
+</svg>

@@ -128,9 +128,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LogicStacks/profile/output/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LogicStacks/profile/output/snake-light.svg">
-    <img src="https://raw.githubusercontent.com/LogicStacks/profile/output/snake-light.svg" alt="Змейка собирает коммиты на графике вкладов GitHub" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LogicStacks/profile/refs/heads/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LogicStacks/profile/refs/heads/output/snake-light.svg">
+    <img src="https://raw.githubusercontent.com/LogicStacks/profile/refs/heads/output/snake-light.svg" alt="Змейка собирает коммиты на графике вкладов GitHub" width="100%">
   </picture>
 </p>
 
